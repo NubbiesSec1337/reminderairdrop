@@ -1,0 +1,20 @@
+{
+    "name": "airdrop-reminder",
+    "version": "1.0.0",
+    "description": "Local airdrop reminder website for managing daily tasks and encrypted accounts",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "dependencies": {
+        "crypto-js": "^4.2.0",
+        "dotenv": "^16.4.1",
+        "express": "^4.18.2",
+        "sql.js": "^1.10.2",
+        "ssh2": "^1.17.0",
+        "ws": "^8.19.0"
+    },
+    "author": "",
+    "license": "ISC"
+}
